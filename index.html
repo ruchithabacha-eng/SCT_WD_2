@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stopwatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1> Stopwatch </h1>
+
+    <div class="watch">
+
+        <svg width="320" height="320">
+
+            <circle
+                class="bg"
+                cx="160"
+                cy="160"
+                r="130"
+            />
+
+            <circle
+                class="progress"
+                cx="160"
+                cy="160"
+                r="130"
+            />
+
+        </svg>
+
+        <div class="time" id="display">
+            00:00.00
+        </div>
+
+    </div>
+
+    <div class="laps" id="laps"></div>
+
+    <div class="controls">
+
+        <button id="reset">⟳</button>
+
+        <button id="start">▶</button>
+
+        <button id="lap">⚑</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
